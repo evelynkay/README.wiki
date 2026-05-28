@@ -1,0 +1,1 @@
+Technical skills and soft skills
